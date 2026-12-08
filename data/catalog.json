@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "d2f4ae1d-f4bc-4bec-aa75-2a46d2a6f4b4",
+      "type": "track",
+      "title": "Spit Your Game (feat. Twista & Bone Thugs-n-Harmony) - 2005 Remaster",
+      "artist": "The Notorious B.I.G.",
+      "album": "Duets: The Final Chapter (20th Anniversary Deluxe)",
+      "posted_by": "Basil",
+      "posted_at": "2026-12-07T20:46:09-05:00",
+      "source_service": "spotify",
+      "source_url": "https://open.spotify.com/track/4jkhY9qLEQbX1rgTy0SMyh",
+      "spotify_url": "https://open.spotify.com/track/4jkhY9qLEQbX1rgTy0SMyh",
+      "apple_music_url": "https://music.apple.com/ca/album/spit-your-game-feat-twista-bone-thugs-n-harmony-2005/1859855268?i=1859855639",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/50/a2/b050a24e-e369-522c-8af1-3acc8fdbc1d5/603497807109.jpg/600x600bb.jpg",
+      "notes": "title, artist, album and 2005 year match",
+      "genre": "Hip-Hop/Rap"
+    },
+    {
       "id": "9749af06-773b-4373-9c8e-396c759b2777",
       "type": "track",
       "title": "1865 (96º In The Shade)",

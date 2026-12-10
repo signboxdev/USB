@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "e5040264-37ff-424c-b770-d8f6b9fcc467",
+      "type": "track",
+      "title": "Cowboys and Angels (2010 Remastered Version)",
+      "artist": "George Michael",
+      "album": "Ladies & Gentlemen",
+      "posted_by": "Drew",
+      "posted_at": "2026-12-10T17:33:53-05:00",
+      "source_service": "apple_music",
+      "source_url": "https://music.apple.com/ca/album/cowboys-and-angels-2010-remastered-version/429945575?i=429945677",
+      "spotify_url": "https://open.spotify.com/track/4WCDSDVpgcxtjT9iT8TMGt",
+      "apple_music_url": "https://music.apple.com/ca/album/cowboys-and-angels-2010-remastered-version/429945575?i=429945677",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/600x600bb.jpg",
+      "notes": "title, artist, album and 1998 year match",
+      "genre": "Pop"
+    },
+    {
       "id": "f81f0a0c-ff46-49e0-94ca-f8664c6c0081",
       "type": "track",
       "title": "911",

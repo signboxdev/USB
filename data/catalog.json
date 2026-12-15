@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "cfcbe7e3-d464-4dc7-9667-224affc765ec",
+      "type": "track",
+      "title": "Searching",
+      "artist": "Change, Luther Vandross",
+      "album": "The Glow of Love (Original Album and Rare Tracks)",
+      "posted_by": "Evan",
+      "posted_at": "2026-12-15T13:55:34-05:00",
+      "source_service": "spotify",
+      "source_url": "https://open.spotify.com/track/3vE6VYTG7LytVOvVTc3PBb",
+      "spotify_url": "https://open.spotify.com/track/3vE6VYTG7LytVOvVTc3PBb",
+      "apple_music_url": null,
+      "match_status": "unmatched",
+      "artwork_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02787279160a62de850ebdb7b3",
+      "notes": "no confirmed Apple match: CA only has 'Searching (LP Version)' on The Glow of Love, album/title differ from Spotify's Original Album and Rare Tracks",
+      "genre": null
+    },
+    {
       "id": "e91b41c9-b876-4c1a-8407-ceee1a6a3caa",
       "type": "track",
       "title": "Kyoto",

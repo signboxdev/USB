@@ -12,11 +12,11 @@
       "source_service": "spotify",
       "source_url": "https://open.spotify.com/track/7vQ8hT2jlA6RhxI4ZxISVd",
       "spotify_url": "https://open.spotify.com/track/7vQ8hT2jlA6RhxI4ZxISVd",
-      "apple_music_url": null,
-      "match_status": "unmatched",
-      "artwork_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029f1fcdc10db2aa3ad1428fe1",
-      "notes": "",
-      "genre": null
+      "apple_music_url": "https://music.apple.com/ca/album/kyoto/1615432265?i=1615432326",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ef/0d/0d/ef0d0d25-98b5-29fb-a782-52c0e7473c01/7071245119058.png/600x600bb.jpg",
+      "notes": "title, artist, album, 2013 release and duration match",
+      "genre": "Hip-Hop/Rap"
     },
     {
       "id": "7ff377e7-c0d6-488d-bebc-9c329a41320b",

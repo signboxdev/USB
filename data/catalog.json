@@ -12,11 +12,11 @@
       "source_service": "spotify",
       "source_url": "https://open.spotify.com/track/3vE6VYTG7LytVOvVTc3PBb",
       "spotify_url": "https://open.spotify.com/track/3vE6VYTG7LytVOvVTc3PBb",
-      "apple_music_url": null,
-      "match_status": "unmatched",
-      "artwork_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02787279160a62de850ebdb7b3",
-      "notes": "no confirmed Apple match: CA only has 'Searching (LP Version)' on The Glow of Love, album/title differ from Spotify's Original Album and Rare Tracks",
-      "genre": null
+      "apple_music_url": "https://music.apple.com/ca/album/searching-feat-luther-vandross-full-length-album-mix/1413373138?i=1413373144",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/6e/a9/e96ea9db-6ffa-6f9d-79da-baa4a0a7a84e/7630045429455_cover.jpg/600x600bb.jpg",
+      "notes": "artist, title and 483093 ms duration match Apple's Full Length Album Mix",
+      "genre": "R&B/Soul"
     },
     {
       "id": "e91b41c9-b876-4c1a-8407-ceee1a6a3caa",

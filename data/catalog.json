@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "b88a98de-1ad4-47d6-b631-ed95cfe2510f",
+      "type": "track",
+      "title": "Hip-Hop",
+      "artist": "Dead Prez",
+      "album": "Let's Get Free",
+      "posted_by": "Evan",
+      "posted_at": "2026-12-16T21:52:56-05:00",
+      "source_service": "spotify",
+      "source_url": "https://open.spotify.com/track/2HoDr1yVksl19omOhc1zWy",
+      "spotify_url": "https://open.spotify.com/track/2HoDr1yVksl19omOhc1zWy",
+      "apple_music_url": "https://music.apple.com/ca/album/hip-hop/219077856?i=219078030",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/fd/68/59fd6880-3fa9-7aca-c2ff-2691645072fa/088561186722.jpg/600x600bb.jpg",
+      "notes": "title, artist, album Let's Get Free, 2000 release and duration match",
+      "genre": "Hip-Hop/Rap"
+    },
+    {
       "id": "cfcbe7e3-d464-4dc7-9667-224affc765ec",
       "type": "track",
       "title": "Searching",

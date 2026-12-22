@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "6c359d3c-aee2-466e-badc-3f98fe8714ae",
+      "type": "track",
+      "title": "Affection",
+      "artist": "Crystal Castles",
+      "album": "(III)",
+      "posted_by": "Evan",
+      "posted_at": "2026-12-22T10:28:05-05:00",
+      "source_service": "spotify",
+      "source_url": "https://open.spotify.com/track/40gzFTGHDjEsE2x7f00jZ4",
+      "spotify_url": "https://open.spotify.com/track/40gzFTGHDjEsE2x7f00jZ4",
+      "apple_music_url": "https://music.apple.com/ca/album/affection/1667362419?i=1667362884",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/af/c2/0c/afc20cde-17b5-2002-7a40-f28536312089/5400863128418_cover.jpg/600x600bb.jpg",
+      "notes": "title, artist, album (III), 2012 and duration match",
+      "genre": "Alternative"
+    },
+    {
       "id": "b88a98de-1ad4-47d6-b631-ed95cfe2510f",
       "type": "track",
       "title": "Hip-Hop",

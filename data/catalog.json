@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "660913ab-a9d1-4e7e-ae5e-7c6f21211c99",
+      "type": "track",
+      "title": "pick up the phone (feat. Quavo)",
+      "artist": "Young Thug, Travis Scott, Quavo",
+      "album": "Birds In The Trap Sing McKnight",
+      "posted_by": "Evan",
+      "posted_at": "2026-12-31T18:11:43-05:00",
+      "source_service": "spotify",
+      "source_url": "https://open.spotify.com/track/20dP2DaMHIAmwWAbp7peSr",
+      "spotify_url": "https://open.spotify.com/track/20dP2DaMHIAmwWAbp7peSr",
+      "apple_music_url": "https://music.apple.com/ca/album/pick-up-the-phone/1151481435?i=1151481753",
+      "match_status": "matched",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b8/e5/27/b8e527c8-aaf4-c7b7-5562-c479458ed7d9/886446092645.jpg/600x600bb.jpg",
+      "notes": "title, artist, album (Birds In The Trap Sing McKnight), 2016 and duration match (Spotify 252262 ms, Apple 252256 ms); Apple Music CA lists the clean version",
+      "genre": "Hip-Hop/Rap"
+    },
+    {
       "id": "6bea5892-0b20-4725-8fd3-61e682da0e65",
       "type": "track",
       "title": "Walking On The Moon (Remastered 2003)",
